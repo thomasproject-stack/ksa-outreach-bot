@@ -1,0 +1,29 @@
+# Secrets & config
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Database & exports (scraped data never leaves the machine)
+*.db
+*.sqlite
+*.sqlite3
+prospects.db
+export_prospects.tsv
+*.tsv
+
+# Scraper cache & logs
+.firecrawl/
+*.log
+enricher.log
+
+# Backups & scratch
+*.bak
+*.bak*
+data/
+output/
